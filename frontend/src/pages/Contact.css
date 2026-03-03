@@ -1,0 +1,178 @@
+/* Contact Page Styles */
+.contact-page {
+  padding-top: 80px;
+}
+
+/* Contact Hero */
+.contact-hero {
+  padding: var(--space-3xl) 0;
+  background: var(--secondary-bg);
+  text-align: center;
+}
+
+.contact-hero h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.contact-hero p {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Contact Content */
+.contact-content {
+  background: var(--primary-bg);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-2xl);
+}
+
+/* Contact Form */
+.contact-form-wrapper {
+  display: flex;
+}
+
+.contact-form {
+  width: 100%;
+  padding: var(--space-2xl);
+}
+
+.contact-form h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xl);
+  color: var(--text-primary);
+}
+
+.status-message {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-lg);
+}
+
+.status-message.success {
+  background: rgba(16, 185, 129, 0.2);
+  color: var(--accent-green);
+}
+
+.form-group {
+  margin-bottom: var(--space-lg);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--space-sm);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.contact-form .btn {
+  width: 100%;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Contact Info */
+.contact-info-wrapper {
+  display: flex;
+}
+
+.contact-info {
+  width: 100%;
+  padding: var(--space-2xl);
+}
+
+.contact-info h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-xl);
+  color: var(--text-primary);
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.contact-info .info-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-primary);
+  font-size: 1.25rem;
+}
+
+.info-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info .info-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.contact-info .info-value {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.whatsapp-cta {
+  margin-bottom: var(--space-xl);
+}
+
+.whatsapp-cta .btn {
+  width: 100%;
+}
+
+.map-container {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .contact-form,
+  .contact-info {
+    padding: var(--space-lg);
+  }
+}

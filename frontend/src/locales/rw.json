@@ -1,0 +1,122 @@
+{
+  "common": {
+    "loading": "Birigenda...",
+    "error": "Habaye ikibazo",
+    "success": "Byagenze neza!",
+    "save": "Bika",
+    "cancel": "Futa",
+    "delete": "Siba",
+    "edit": "Hindura",
+    "add": "Ongeraho",
+    "view": "Reba",
+    "back": "Subira",
+    "home": "Imbere",
+    "readMore": "Soma byinshi",
+    "viewAll": "Reba byose"
+  },
+  "nav": {
+    "home": "Imbere",
+    "about": "Ibyo nzibarongo",
+    "projects": "Ibikoresho",
+    "collaborators": "Itsinda",
+    "blog": "Blog",
+    "contact": "Twandikire",
+    "cv": "CV",
+    "admin": "Admin",
+    "login": "Injira",
+    "logout": "Sohoka"
+  },
+  "hero": {
+    "title": "𝔎𝔴𝔦𝔷𝔢𝔯𝔞 𝔇𝔢𝔯𝔯𝔦𝔠𝔨",
+    "subtitle": "Kubaka Digital eyo mu Africa",
+    "tagline": "Umubuyazi w'inyuma-njye | Umuhanzi wa AI | Umukozi w'Ihererekana | CEO w'Ikigega cya Tekinoloji",
+    "viewProjects": "Reba Ibikoresho",
+    "downloadCV": "Dawuniloda CV",
+    "contactMe": "Twandikire"
+  },
+  "about": {
+    "title": "Ibyo nzibarongo",
+    "bio": "Ndi Kwizera Derrick, umuhutu w'imyaka 16 uvuka mu Rwanda, umubuyazi w'inyuma-njye, w'ibishushanyo bya AI, uhishakiye ikibazo cy'iperereza no kurengera ikoranabuhanga, kandi natega guhagarika ikigega cya tekinoloji mu Africa.",
+    "story": "Inzira yanjye yatangiye i Rwanda, yinjiye mu Uganda mu myaka 3, nyuma ikagaruka i Rwanda. Ibi byatumye ngeroza kandi nibumvikane.",
+    "mission": "Ntegetswe kubaka imikorere ya digital ikomeye ihindura uburezi, ubuzima, n'ubucuruzi mu Africa.",
+    "vision": "Kuba CEO wa tekinoloji akora ibikoresho bihora mu Africa, abafashamo n'ikintu cyihutirwa."
+  },
+  "education": {
+    "title": "Inzira y'Uburezi",
+    "kibengaNursery": "Kibenga Nursery School",
+    "kibengaPrimary": "Kibenga Primary School",
+    "africaKayonza": "Africa Kayonza Newlife",
+    "kabirizi": "Kabirizi Secondary School",
+    "kageyo": "Kageyo TVET School",
+    "level": "Ikiciro",
+    "softwareDev": "L3 Ububushishozi bwa Software"
+  },
+  "skills": {
+    "title": "Ubumenyi n'Ikoreshije",
+    "frontend": "Ikubaka ya interineti",
+    "backend": "Ikubaka y'inyuma",
+    "database": "Amakuru",
+    "tools": "Ibikoresho n'Imiterere",
+    "security": "Ihererekana"
+  },
+  "projects": {
+    "title": "Ibikoresho byanjye",
+    "subtitle": "Ibyigirwamo bikozwe n'ikintu cyihutirwa",
+    "filterAll": "Byose",
+    "filterAI": "AI",
+    "filterEducation": "Uburezi",
+    "filterECommerce": "Idagari",
+    "filterMedia": "Midia",
+    "filterHealthcare": "Ubuzima",
+    "viewDemo": "Reba Demo",
+    "viewCode": "Reba Code",
+    "featured": "Ibyifashishije"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Ibyifashisho kuri tekinoloji, ikintu kibishya, n'ikin水道cya Digital mu Africa",
+    "readMore": "Soma byinshi",
+    "publishedOn": "Wasezeranye kuri",
+    "by": "na"
+  },
+  "contact": {
+    "title": "Twandikire",
+    "subtitle": "Tugure ikintu kibishya hamwe",
+    "name": "Izina ryawe",
+    "email": "Email yawe",
+    "subject": "Ikigirwamwo",
+    "message": "Ubutumwa bwawe",
+    "send": "Tuma Ubutumwa",
+    "sending": "Biragenda...",
+    "success": "Ubutumwa bwatanzwe neza!",
+    "phone": "Telefoni",
+    "location": "Kigali, Rwanda",
+    "whatsapp": "Vuga kuri WhatsApp"
+  },
+  "testimonials": {
+    "title": "Ibyavuzwe n'Abantu",
+    "subtitle": "Ibitekerezo bikurikiranwa n'abakozi n'abafashisi"
+  },
+  "newsletter": {
+    "title": "Komeza",
+    "subtitle": "Fata amakuru yavuye kuri twe",
+    "placeholder": "Andika email yawe",
+    "subscribe": "Fata",
+    "success": "Murakoze kwifata!",
+    "alreadySubscribed": "Mwaratwifata!"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "projects": "Ibikoresho",
+    "blog": "Ibyanditswe",
+    "messages": "Ubutumwa",
+    "subscribers": "Abifashishije",
+    "analytics": "Ibyerekanyi",
+    "totalViews": "Umubare w'Abareba",
+    "totalProjects": "Ibikoresho byose",
+    "totalPosts": "Ibyanditswe byose",
+    "totalMessages": "Ubutumwa bwose"
+  },
+  "footer": "Nta mpamvu",
+  "madeWith": "Ikozwe na"
+}

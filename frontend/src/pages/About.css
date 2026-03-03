@@ -1,0 +1,251 @@
+/* About Page Styles */
+.about-page {
+  padding-top: 80px;
+}
+
+/* About Hero */
+.about-hero {
+  padding: var(--space-3xl) 0;
+  background: var(--secondary-bg);
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  margin-bottom: var(--space-lg);
+}
+
+.hero-badges {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.hero-badges .badge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+/* Bio Section */
+.about-bio {
+  background: var(--primary-bg);
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.bio-image .image-frame {
+  position: relative;
+  width: 300px;
+  height: 350px;
+  margin: 0 auto;
+}
+
+.bio-image .image-frame::before {
+  content: '';
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: 15px;
+  bottom: 15px;
+  border: 2px solid var(--gold-primary);
+  border-radius: var(--radius-lg);
+  opacity: 0.5;
+}
+
+.bio-image .image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bio-image .gothic-text {
+  font-size: 6rem;
+}
+
+.bio-content h2 {
+  font-size: 2rem;
+  margin-bottom: var(--space-lg);
+  color: var(--text-primary);
+}
+
+.bio-content p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.bio-content .mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.bio-content .mv-item {
+  padding: var(--space-lg);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.bio-content .mv-icon {
+  color: var(--gold-primary);
+  font-size: 1.5rem;
+  margin-bottom: var(--space-sm);
+  display: block;
+}
+
+.bio-content .mv-item h4 {
+  color: var(--gold-primary);
+  margin-bottom: var(--space-xs);
+}
+
+/* Education Timeline */
+.about-education {
+  background: var(--secondary-bg);
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--border-color);
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: calc(50% + 30px);
+  margin-bottom: var(--space-xl);
+}
+
+.timeline-item:nth-child(even) {
+  justify-content: flex-start;
+  padding-right: 0;
+  padding-left: calc(50% + 30px);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 16px;
+  background: var(--gold-primary);
+  border-radius: 50%;
+  box-shadow: var(--shadow-gold);
+}
+
+.timeline-content {
+  padding: var(--space-lg);
+  max-width: 350px;
+}
+
+.timeline-year {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--gold-primary);
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-content h3 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-level {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* Skills Section */
+.about-skills {
+  background: var(--primary-bg);
+}
+
+.skills-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.skill-tag {
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  transition: var(--transition-fast);
+}
+
+.skill-tag:hover {
+  color: var(--gold-primary);
+  border-color: var(--gold-primary);
+  background: rgba(255, 215, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .bio-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .bio-content .mission-vision {
+    grid-template-columns: 1fr;
+  }
+  
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    padding-left: 50px;
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+  
+  .timeline-dot {
+    left: 20px;
+  }
+}

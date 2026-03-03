@@ -1,0 +1,12 @@
+/* Home Page Styles */
+.home {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .home {
+    overflow-x: hidden;
+  }
+}

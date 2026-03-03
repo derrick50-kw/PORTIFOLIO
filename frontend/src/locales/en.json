@@ -1,0 +1,204 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "view": "View",
+    "back": "Back",
+    "home": "Home",
+    "readMore": "Read More",
+    "viewAll": "View All"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "collaborators": "Team",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cv": "CV",
+    "admin": "Admin",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Building Africa's Digital Future",
+    "subtitle": "Hi, I'm Derrick — a young software developer turning ideas into intelligent systems.",
+    "tagline": "AI Builder | Full Stack Developer | Future Tech Leader",
+    "viewProjects": "View Projects",
+    "downloadCV": "Download CV",
+    "contactMe": "Let's Work Together",
+    "mission": "My mission is to create scalable, intelligent platforms that empower African communities through technology."
+  },
+  "vision": {
+    "title": "Why I Build",
+    "subtitle": "I believe Africa's future depends on digital innovation.",
+    "content": "I am focused on solving real-world problems using AI and modern web systems. I build not just websites — I build digital solutions.",
+    "stats": {
+      "projects": "Major Projects",
+      "years": "Years Learning",
+      "passion": "Passion for Innovation",
+      "future": "Future AI Founder"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "I am Kwizera Derrick, a 16-year-old Rwandan Full-Stack Developer, AI System Builder, Ethical Cybersecurity Enthusiast, and Future African Tech CEO.",
+    "story": "My journey began in Rwanda, moved to Uganda at age 3, and later returned to Rwanda. This diverse background has shaped my resilience and adaptability.",
+    "mission": "My mission is to build scalable digital systems that transform Africa's education, healthcare, and business sectors.",
+    "vision": "To become a technology CEO building solutions across Africa, empowering communities through innovation.",
+    "details": {
+      "birthdate": "August 3, 2008",
+      "location": "Kigali, Rwanda",
+      "school": "Kageyo TVET School",
+      "program": "L3 Software Development",
+      "interests": "AI, Healthcare Technology, E-Learning systems",
+      "goal": "Launch tech startup that serves East Africa"
+    },
+    "timeline": {
+      "title": "My Journey",
+      "2020": "Started learning tech basics",
+      "2023": "Began software development studies",
+      "2025": "Building full-stack systems"
+    }
+  },
+  "skills": {
+    "title": "Skills & Tech Stack",
+    "frontend": "Frontend Development",
+    "backend": "Backend Development",
+    "database": "Database",
+    "tools": "Tools & Platforms",
+    "security": "Security",
+    "techStack": {
+      "frontend": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      "backend": ["PHP", "MySQL", "Firebase", "Authentication Systems"],
+      "tools": ["Git", "VS Code", "Database Design", "API Integration"]
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "Innovative solutions built with cutting-edge technology",
+    "filterAll": "All",
+    "filterAI": "AI",
+    "filterEducation": "Education",
+    "filterECommerce": "E-Commerce",
+    "filterMedia": "Media",
+    "filterHealthcare": "Healthcare",
+    "viewDemo": "View Demo",
+    "viewCode": "View Code",
+    "featured": "Featured",
+    "viewCaseStudy": "View Case Study",
+    "projectDetails": {
+      "rwandlearn": {
+        "title": "RwandLearn Hub",
+        "mission": "Smart E-learning platform for Rwandan students",
+        "problem": "Limited access to quality education resources"
+      },
+      "derrickFilms": {
+        "title": "Derrick Films",
+        "mission": "Movie streaming & sales system",
+        "problem": "Limited distribution channels for local filmmakers"
+      },
+      "shopping": {
+        "title": "Derrick Online Shopping",
+        "mission": "E-commerce platform inspired by Alibaba Group",
+        "problem": "Need for local e-commerce solutions"
+      },
+      "derrickAI": {
+        "title": "Derrick AI",
+        "mission": "AI-powered assistant system",
+        "problem": "Lack of AI solutions tailored for African context"
+      }
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What I can do for you",
+    "fullStack": "Full Stack Web Development",
+    "webSystems": "Custom Web Systems",
+    "aiChatbot": "AI Chatbot Development",
+    "database": "Database Architecture",
+    "mvp": "Startup MVP Development"
+  },
+  "workEthic": {
+    "title": "How I Work",
+    "items": {
+      "cleanCode": "Clean Code Structure",
+      "scalable": "Scalable System Design",
+      "userCentered": "User-Centered Design Thinking",
+      "performance": "Performance Optimization",
+      "security": "Security First Approach",
+      "learning": "Continuous Learning Mindset"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Thoughts on technology, innovation, and Africa's digital future",
+    "readMore": "Read More",
+    "publishedOn": "Published on",
+    "by": "by"
+  },
+  "testimonials": {
+    "title": "What People Say",
+    "subtitle": "Recommendations from colleagues and mentors",
+    "quotes": [
+      {
+        "text": "Derrick shows incredible innovation for his age.",
+        "author": "Mentor"
+      },
+      {
+        "text": "His systems are clean, smart, and scalable.",
+        "author": "Colleague"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something amazing together",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "phone": "Phone",
+    "location": "Kigali, Rwanda",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "newsletter": {
+    "title": "Stay Updated",
+    "subtitle": "Subscribe to my newsletter for the latest updates",
+    "placeholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "success": "Thank you for subscribing!",
+    "alreadySubscribed": "You're already subscribed!"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "blog": "Blog Posts",
+    "messages": "Messages",
+    "subscribers": "Subscribers",
+    "analytics": "Analytics",
+    "totalViews": "Total Views",
+    "totalProjects": "Total Projects",
+    "totalPosts": "Total Posts",
+    "totalMessages": "Total Messages"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "madeWith": "Made with",
+    "message": "Built with passion in Rwanda 🇷🇼 — Ready for the World."
+  },
+  "counters": {
+    "platformsBuilt": "Platforms Built",
+    "technologiesUsed": "Technologies Used",
+    "visionForAfrica": "Vision for Africa"
+  }
+}
